@@ -2,6 +2,10 @@
 
 ## Project Overview
 
+## Presentation Video
+
+The narrated project presentation is available in the Releases section of this repository.
+
 This project investigates which golfer performance metrics are most strongly associated with PGA Tour earnings. Multiple linear regression was used to identify significant predictors while addressing multicollinearity and improving model interpretability.
 
 ## Research Question
@@ -55,7 +59,7 @@ Source: PGA Tour statistics dataset from *Business Statistics: A First Course*.
 
 - Golf Regression Analysis.xlsx
 - Predicting PGA Tour Earnings.pptx
-- Narrated Presentation Video (Release v1.0)
+- Narrated Presentation Video (Available in Releases, v1.0)
 
 ## Author
 
